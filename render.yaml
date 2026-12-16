@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: smartcrop
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    region: singapore
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: SMARTCROP_SECRET_KEY
+        generateValue: true
+      - key: SMARTCROP_DB_PATH
+        value: /tmp/smartcrop.db
+      # Note: Render Free tier does not include a persistent disk.
+      # To persist SQLite across redeploys, upgrade to Starter plan and attach a disk at /data
+      # with SMARTCROP_DB_PATH=/data/smartcrop.db.
