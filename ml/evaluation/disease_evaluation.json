@@ -1,0 +1,98 @@
+{
+  "status": "trained",
+  "supported_crops": [
+    "Tomato",
+    "Rice"
+  ],
+  "model_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\saved_models\\disease_model.joblib",
+  "classes": [
+    "Rice___Brown_spot",
+    "Rice___Healthy",
+    "Rice___Leaf_blast",
+    "Tomato___Early_blight",
+    "Tomato___Healthy",
+    "Tomato___Late_blight"
+  ],
+  "class_image_counts": {
+    "Tomato___Healthy": 192,
+    "Tomato___Early_blight": 169,
+    "Tomato___Late_blight": 193,
+    "Rice___Healthy": 180,
+    "Rice___Leaf_blast": 180,
+    "Rice___Brown_spot": 180
+  },
+  "metrics": {
+    "test_accuracy": 0.7763,
+    "f1_macro": 0.7756,
+    "cv_accuracy_mean": 0.8108,
+    "cv_accuracy_std": 0.0303,
+    "tomato_only_accuracy": 0.7477,
+    "rice_only_accuracy": 0.9167,
+    "crop_id_accuracy": 0.9498,
+    "train_samples": 875,
+    "test_samples": 219,
+    "total_samples": 1094,
+    "gate_accuracy": 0.839,
+    "supported_pass_rate": 0.8767,
+    "unsupported_reject_rate": 0.7958,
+    "unsupported_samples": 951
+  },
+  "ood_class_thresholds": [
+    15.417,
+    11.648,
+    18.635,
+    14.324,
+    18.941,
+    22.319
+  ],
+  "per_class_metrics": {
+    "Rice___Brown_spot": {
+      "precision": 0.8108,
+      "recall": 0.8333,
+      "f1-score": 0.8219,
+      "support": 36.0
+    },
+    "Rice___Healthy": {
+      "precision": 0.7955,
+      "recall": 0.9722,
+      "f1-score": 0.875,
+      "support": 36.0
+    },
+    "Rice___Leaf_blast": {
+      "precision": 0.9091,
+      "recall": 0.8333,
+      "f1-score": 0.8696,
+      "support": 36.0
+    },
+    "Tomato___Early_blight": {
+      "precision": 0.5909,
+      "recall": 0.7647,
+      "f1-score": 0.6667,
+      "support": 34.0
+    },
+    "Tomato___Healthy": {
+      "precision": 0.9355,
+      "recall": 0.7632,
+      "f1-score": 0.8406,
+      "support": 38.0
+    },
+    "Tomato___Late_blight": {
+      "precision": 0.6667,
+      "recall": 0.5128,
+      "f1-score": 0.5797,
+      "support": 39.0
+    },
+    "macro avg": {
+      "precision": 0.7847,
+      "recall": 0.7799,
+      "f1-score": 0.7756,
+      "support": 219.0
+    },
+    "weighted avg": {
+      "precision": 0.7863,
+      "recall": 0.7763,
+      "f1-score": 0.7745,
+      "support": 219.0
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "status": "trained",
+  "model_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\saved_models\\yield_model.joblib",
+  "feature_names": [
+    "crop_id",
+    "area_acres",
+    "N",
+    "P",
+    "K",
+    "rainfall",
+    "temperature",
+    "irrigation_factor"
+  ],
+  "target_column": "yield_tonnes_ha",
+  "metrics": {
+    "r2_score": 0.9707,
+    "mae_t_ha": 0.9349,
+    "rmse_t_ha": 1.6168,
+    "cv_r2_mean": 0.9606,
+    "cv_r2_std": 0.0077,
+    "train_samples": 1056,
+    "test_samples": 264,
+    "total_samples": 1320
+  },
+  "feature_importance": {
+    "crop_id": 0.4145,
+    "area_acres": 0.0033,
+    "N": 0.0256,
+    "P": 0.0447,
+    "K": 0.3501,
+    "rainfall": 0.1168,
+    "temperature": 0.007,
+    "irrigation_factor": 0.0382
+  },
+  "dataset_note": "Trained on workspace crop_yield.csv (1,320 rows, 22 crop_ids). Because this CSV originates from baseline agronomic yield curves, replace ml/datasets/crop_yield.csv with local empirical yield records for production calibration."
+}

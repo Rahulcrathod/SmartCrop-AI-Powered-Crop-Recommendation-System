@@ -1,0 +1,134 @@
+{
+  "crop_recommendation": {
+    "status": "ready",
+    "source_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\datasets\\crop_recommendation.csv",
+    "clean_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\datasets\\crop_recommendation_clean.csv",
+    "initial_rows": 1320,
+    "cleaned_rows": 1320,
+    "columns": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall",
+      "label"
+    ],
+    "input_columns": [
+      "N",
+      "P",
+      "K",
+      "temperature",
+      "humidity",
+      "ph",
+      "rainfall"
+    ],
+    "target_column": "label",
+    "missing_values_found": {
+      "N": 0,
+      "P": 0,
+      "K": 0,
+      "temperature": 0,
+      "humidity": 0,
+      "ph": 0,
+      "rainfall": 0,
+      "label": 0
+    },
+    "duplicates_removed": 0,
+    "invalid_rows_removed": 0,
+    "num_classes": 22,
+    "classes": [
+      "apple",
+      "banana",
+      "blackgram",
+      "chickpea",
+      "coconut",
+      "coffee",
+      "cotton",
+      "grapes",
+      "jute",
+      "kidneybeans",
+      "lentil",
+      "maize",
+      "mango",
+      "mothbeans",
+      "mungbean",
+      "muskmelon",
+      "orange",
+      "papaya",
+      "pigeonpeas",
+      "pomegranate",
+      "rice",
+      "watermelon"
+    ],
+    "dataset_note": "Loaded from existing workspace dataset (smartcrop-ai/backend/data/crop_recommendation.csv). Records represent 22 crop agronomic nutrient and climate profiles (60 samples per crop)."
+  },
+  "crop_yield": {
+    "status": "ready",
+    "source_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\datasets\\crop_yield.csv",
+    "clean_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\datasets\\crop_yield_clean.csv",
+    "initial_rows": 1320,
+    "cleaned_rows": 1320,
+    "columns": [
+      "crop_id",
+      "area_acres",
+      "N",
+      "P",
+      "K",
+      "rainfall",
+      "temperature",
+      "irrigation_factor",
+      "yield_tonnes_ha"
+    ],
+    "input_columns": [
+      "crop_id",
+      "area_acres",
+      "N",
+      "P",
+      "K",
+      "rainfall",
+      "temperature",
+      "irrigation_factor"
+    ],
+    "target_column": "yield_tonnes_ha",
+    "missing_values_found": {
+      "crop_id": 0,
+      "area_acres": 0,
+      "N": 0,
+      "P": 0,
+      "K": 0,
+      "rainfall": 0,
+      "temperature": 0,
+      "irrigation_factor": 0,
+      "yield_tonnes_ha": 0
+    },
+    "duplicates_removed": 0,
+    "invalid_rows_removed": 0,
+    "dataset_note": "Loaded from existing workspace dataset (smartcrop-ai/backend/data/crop_yield.csv). Note: This workspace CSV was generated from crop base-yield profiles; replace with empirical ICAR/state agricultural yield survey data (with matching columns) for field-calibrated predictions."
+  },
+  "plant_disease": {
+    "status": "ready",
+    "dataset_dir": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\datasets\\plant_disease",
+    "expected_classes": [
+      "Tomato___Healthy",
+      "Tomato___Early_blight",
+      "Tomato___Late_blight",
+      "Rice___Healthy",
+      "Rice___Leaf_blast",
+      "Rice___Brown_spot"
+    ],
+    "class_image_counts": {
+      "Tomato___Healthy": 192,
+      "Tomato___Early_blight": 169,
+      "Tomato___Late_blight": 193,
+      "Rice___Healthy": 180,
+      "Rice___Leaf_blast": 180,
+      "Rice___Brown_spot": 180
+    },
+    "total_images": 1094,
+    "ready_classes": 6,
+    "required_classes": 6,
+    "requirements_note": "Place labeled RGB Tomato and Rice leaf images (>= 5 per class, recommended 150+ per class) into ml/datasets/plant_disease/<condition_folder>/ and run ml/training/train_disease_model.py."
+  }
+}

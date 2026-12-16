@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+backend/.env
+backend/app/database/smartcrop.db
+backend/app/database/*.db*
+backend/.secret_key
+
+# Raw Downloaded Leaf Image Datasets (~435 MB - regenerate via ml/datasets/prepare_tomato_rice_dataset.py)
+ml/datasets/plant_disease/*
+!ml/datasets/plant_disease/dataset_manifest.json
+ml/datasets/plantdoc_test/
+ml/datasets/unsupported_crops/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db

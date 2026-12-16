@@ -1,0 +1,15 @@
+{
+  "supported_crops": [
+    "Tomato",
+    "Rice"
+  ],
+  "class_counts": {
+    "Rice___Brown_spot": 180,
+    "Rice___Healthy": 180,
+    "Rice___Leaf_blast": 180,
+    "Tomato___Early_blight": 169,
+    "Tomato___Healthy": 192,
+    "Tomato___Late_blight": 193
+  },
+  "total_images": 1094
+}

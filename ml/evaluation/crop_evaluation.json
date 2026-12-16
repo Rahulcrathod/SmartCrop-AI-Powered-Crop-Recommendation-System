@@ -1,0 +1,204 @@
+{
+  "model_path": "C:\\Users\\Rahul\\.gemini\\antigravity\\scratch\\SmartCrop\\ml\\saved_models\\crop_model.joblib",
+  "feature_names": [
+    "N",
+    "P",
+    "K",
+    "temperature",
+    "humidity",
+    "ph",
+    "rainfall"
+  ],
+  "classes": [
+    "apple",
+    "banana",
+    "blackgram",
+    "chickpea",
+    "coconut",
+    "coffee",
+    "cotton",
+    "grapes",
+    "jute",
+    "kidneybeans",
+    "lentil",
+    "maize",
+    "mango",
+    "mothbeans",
+    "mungbean",
+    "muskmelon",
+    "orange",
+    "papaya",
+    "pigeonpeas",
+    "pomegranate",
+    "rice",
+    "watermelon"
+  ],
+  "num_classes": 22,
+  "metrics": {
+    "train_accuracy": 1.0,
+    "test_accuracy": 0.9773,
+    "precision_macro": 0.9795,
+    "recall_macro": 0.9773,
+    "f1_macro": 0.9775,
+    "cv_accuracy_mean": 0.9795,
+    "cv_accuracy_std": 0.0019,
+    "train_samples": 1056,
+    "test_samples": 264,
+    "total_samples": 1320
+  },
+  "feature_importance": {
+    "N": 0.1202,
+    "P": 0.1602,
+    "K": 0.1817,
+    "temperature": 0.078,
+    "humidity": 0.2031,
+    "ph": 0.0502,
+    "rainfall": 0.2066
+  },
+  "per_class_metrics": {
+    "apple": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "banana": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "blackgram": {
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1-score": 0.9565,
+      "support": 12.0
+    },
+    "chickpea": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "coconut": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "coffee": {
+      "precision": 1.0,
+      "recall": 0.9167,
+      "f1-score": 0.9565,
+      "support": 12.0
+    },
+    "cotton": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "grapes": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "jute": {
+      "precision": 0.9167,
+      "recall": 0.9167,
+      "f1-score": 0.9167,
+      "support": 12.0
+    },
+    "kidneybeans": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "lentil": {
+      "precision": 1.0,
+      "recall": 0.8333,
+      "f1-score": 0.9091,
+      "support": 12.0
+    },
+    "maize": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "mango": {
+      "precision": 0.9231,
+      "recall": 1.0,
+      "f1-score": 0.96,
+      "support": 12.0
+    },
+    "mothbeans": {
+      "precision": 0.7857,
+      "recall": 0.9167,
+      "f1-score": 0.8462,
+      "support": 12.0
+    },
+    "mungbean": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "muskmelon": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "orange": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "papaya": {
+      "precision": 0.9231,
+      "recall": 1.0,
+      "f1-score": 0.96,
+      "support": 12.0
+    },
+    "pigeonpeas": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "pomegranate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "rice": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "watermelon": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 12.0
+    },
+    "macro avg": {
+      "precision": 0.9795,
+      "recall": 0.9773,
+      "f1-score": 0.9775,
+      "support": 264.0
+    },
+    "weighted avg": {
+      "precision": 0.9795,
+      "recall": 0.9773,
+      "f1-score": 0.9775,
+      "support": 264.0
+    }
+  }
+}

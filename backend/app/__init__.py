@@ -1,0 +1,1 @@
+"""SmartCrop Backend Application Package."""
