@@ -7,9 +7,11 @@ loads ML models, and registers all Auth, Farmer, and Admin routes.
 from contextlib import asynccontextmanager
 from fastapi import Depends, FastAPI, HTTPException, Response
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.auth.security import get_current_principal, hash_password
-from app.config import ADMIN_INIT_EMAIL, ADMIN_INIT_NAME, ADMIN_INIT_PASSWORD, CORS_ORIGINS
+from app.config import ADMIN_INIT_EMAIL, ADMIN_INIT_NAME, ADMIN_INIT_PASSWORD, CORS_ORIGINS, PROJECT_ROOT
 from app.database.db import get_connection, init_db, utc_now
 from app.recommendation.recommender import load_crop_model
 from app.routes import admin_routes, auth_routes, farmer_routes
@@ -110,3 +112,24 @@ async def text_to_speech(req: TtsRequest, _principal: dict = Depends(get_current
 @app.get("/api/tts/voices", tags=["Voice"])
 def list_tts_languages():
     return {"supported_languages": SUPPORTED_TTS_LANGUAGES}
+
+
+FRONTEND_DIST_DIR = PROJECT_ROOT / "frontend" / "dist"
+if FRONTEND_DIST_DIR.is_dir():
+    assets_dir = FRONTEND_DIST_DIR / "assets"
+    if assets_dir.is_dir():
+        app.mount("/assets", StaticFiles(directory=str(assets_dir)), name="frontend-assets")
+
+    images_dir = FRONTEND_DIST_DIR / "images"
+    if images_dir.is_dir():
+        app.mount("/images", StaticFiles(directory=str(images_dir)), name="frontend-images")
+
+    @app.get("/{full_path:path}", include_in_schema=False)
+    def serve_spa(full_path: str):
+        if full_path == "api" or full_path.startswith("api/"):
+            raise HTTPException(status_code=404, detail="API endpoint not found")
+        dist_root = FRONTEND_DIST_DIR.resolve()
+        candidate = (dist_root / full_path).resolve()
+        if full_path and candidate.is_relative_to(dist_root) and candidate.is_file():
+            return FileResponse(str(candidate))
+        return FileResponse(str(dist_root / "index.html"))
